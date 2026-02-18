@@ -2279,7 +2279,7 @@ a {
 }
 
 .nav-link:hover {
-  border-bottom-color: var(--accent-color--a-600);
+  border-bottom-color: var(--accent-color--a-500);
   color: var(--accent-color--a-500);
 }
 
@@ -3220,6 +3220,23 @@ a {
   line-height: 1.5em;
 }
 
+.live-now-box {
+  background-color: var(--primary-color--p-700);
+}
+
+.live-now-box .testimonial-item-text-1 {
+  color: var(--background-color--bg-100);
+}
+
+.next-drops-box {
+  background-color: var(--accent-color--a-500);
+}
+
+.next-drops-box .testimonial-item-text-3,
+.next-drops-box .testimonial-item-text-4 {
+  color: var(--neutral-color--n-900);
+}
+
 .cta-section {
   padding-right: var(--_sizes---section--padding-horizontal);
   padding-bottom: 20px;
@@ -3385,7 +3402,7 @@ a {
 }
 
 .footer-link:hover {
-  border-bottom-color: var(--accent-color--a-600);
+  border-bottom-color: var(--accent-color--a-500);
   color: var(--accent-color--a-600);
 }
 
